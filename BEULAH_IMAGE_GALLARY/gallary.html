@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallary | Free Photo</title>
+    <link rel="stylesheet" href="gallary.css">
+</head>
+<body>
+    <!-- 1. LEFT SIDEBAR -->
+  <aside class="sidebar">
+    <a href="#" class="logo" aria-label="Home">🅿</a>
+
+    <nav class="side-nav" aria-label="Main">
+      <a href="#" class="side-link" aria-label="Photos">🖼</a>
+      <a href="#" class="side-link" aria-label="Illustrations">✒</a>
+    </nav>
+
+    <nav class="side-nav" aria-label="Library">
+      <a href="#" class="side-link" aria-label="Explore">🧭</a>
+      <a href="#" class="side-link" aria-label="Collections">🗂</a>
+      <a href="#" class="side-link" aria-label="Downloads">⬇</a>
+    </nav>
+
+    <nav class="side-nav" aria-label="Saved">
+      <a href="#" class="side-link" aria-label="Saved">🔖</a>
+    </nav>
+
+    <nav class="side-nav side-bottom" aria-label="Account">
+      <a href="#" class="side-link" aria-label="Profile">👤</a>
+      <a href="#" class="side-link" aria-label="Language">🌐</a>
+      <a href="#" class="side-link" aria-label="Menu">☰</a>
+    </nav>
+  </aside>
+
+  <!-- Everything to the right of the sidebar lives inside <main> -->
+  <main class="page">
+
+    <!-- 2. TOP BAR -->
+    <header class="topbar">
+      <form class="search" role="search">
+        <label for="search-input" class="sr-only">Search photos</label>
+        <input type="search" id="search-input" name="q" value="gallery" placeholder="Search photos">
+        <button type="submit" aria-label="Search">🔍</button>
+      </form>
+
+      <div class="top-links">
+        <a href="#" class="top-link">Get Premium</a>
+        <a href="#" class="top-link">Log in</a>
+        <a href="#" class="btn-outline">Submit an image</a>
+      </div>
+    </header>
+
+    <!-- 3. TABS + FILTERS -->
+    <div class="toolbar">
+      <nav class="tabs" aria-label="Content type">
+        <a href="#" class="tab active">Photos <span class="count">8.2k</span></a>
+        <a href="#" class="tab">Illustrations <span class="count">211</span></a>
+        <a href="#" class="tab">More ▾</a>
+      </nav>
+
+            <div class="filters">
+
+        <!-- License dropdown -->
+        <div class="dropdown" data-filter="license" data-default="all" data-default-label="License" data-prefix="License: ">
+          <button type="button" class="filter-btn" aria-haspopup="true" aria-expanded="false">
+            <span class="filter-label">License</span> ▾
+          </button>
+          <ul class="menu" hidden>
+            <li><button type="button" class="menu-item selected" data-value="all">All licenses</button></li>
+            <li><button type="button" class="menu-item" data-value="free">Free</button></li>
+            <li><button type="button" class="menu-item" data-value="premium">Premium</button></li>
+          </ul>
+        </div>
+
+        <!-- Orientation dropdown -->
+        <div class="dropdown" data-filter="orientation" data-default="all" data-default-label="Orientation" data-prefix="Orientation: ">
+          <button type="button" class="filter-btn" aria-haspopup="true" aria-expanded="false">
+            <span class="filter-label">Orientation</span> ▾
+          </button>
+          <ul class="menu" hidden>
+            <li><button type="button" class="menu-item selected" data-value="all">All orientations</button></li>
+            <li><button type="button" class="menu-item" data-value="landscape">Landscape</button></li>
+            <li><button type="button" class="menu-item" data-value="portrait">Portrait</button></li>
+            <li><button type="button" class="menu-item" data-value="square">Square</button></li>
+          </ul>
+        </div>
+
+        <!-- Sort dropdown -->
+        <div class="dropdown" data-filter="sort" data-default="relevance" data-default-label="Sort by Relevance" data-prefix="Sort by ">
+          <button type="button" class="filter-btn" aria-haspopup="true" aria-expanded="false">
+            <span class="filter-label">Sort by Relevance</span> ▾
+          </button>
+          <ul class="menu" hidden>
+            <li><button type="button" class="menu-item selected" data-value="relevance">Relevance</button></li>
+            <li><button type="button" class="menu-item" data-value="az">Title A–Z</button></li>
+            <li><button type="button" class="menu-item" data-value="za">Title Z–A</button></li>
+          </ul>
+        </div>
+
+      </div>
+      
+        <!-- Sort dropdown -->
+        <div class="dropdown" data-filter="sort" data-default="relevance" data-default-label="Sort by Relevance" data-prefix="Sort by ">
+          <button type="button" class="filter-btn" aria-haspopup="true" aria-expanded="false">
+            <span class="filter-label">Sort by Relevance</span> ▾
+          </button>
+          <ul class="menu" hidden>
+            <li><button type="button" class="menu-item selected" data-value="relevance">Relevance</button></li>
+            <li><button type="button" class="menu-item" data-value="az">Title A–Z</button></li>
+            <li><button type="button" class="menu-item" data-value="za">Title Z–A</button></li>
+          </ul>
+        </div>
+
+      </div>
+
+    <!-- 4. PAGE TITLE -->
+    <h1 class="page-title">Gallery</h1>
+
+    <!-- 5. CATEGORY CHIPS -->
+<ul class="chips">
+  <li>
+    <a href="#" class="chip" data-category="art-gallery">
+      <img src="IMAGES/ART GALLARY/ART 1.avif" alt="Art Gallery photo 1">
+      <span>Art Gallery</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="museum">
+      <img src="IMAGES/MUSEUMS/MUS 1.avif" alt="Museum photo 1">
+      <span>Museum</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="gallery-wall">
+      <img src="IMAGES/GALLARY WALL/GW 1.webp" alt="Gallery Wall photo 1">
+      <span>Gallery Wall</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="exhibition">
+      <img src="IMAGES/EXHIBITION/EX 1.avif" alt="Exhibition photo 1">
+      <span>Exhibition</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="picture">
+      <img src="IMAGES/PICTURE/PIC 1.avif" alt="Picture photo 1">
+      <span>Picture</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="painting">
+      <img src="IMAGES/PAINTING/PAINT 1.avif" alt="Painting photo 1">
+      <span>Painting</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="photo-gallery">
+      <img src="IMAGES/PHOTO GALLARY/PG 1.avif" alt="Photo Gallery photo 1">
+      <span>Photo Gallery</span>
+    </a>
+  </li>
+  <li>
+    <a href="#" class="chip" data-category="art">
+      <img src="IMAGES/ART/ART 1.avif" alt="Art photo 1">
+      <span>Art</span>
+    </a>
+  </li>
+</ul>
+
+    <!-- 5b. NO RESULTS MESSAGE (hidden until a search finds nothing) -->
+    <div class="no-results" id="no-results" hidden>
+      <p>No photos match your search.</p>
+      <button type="button" class="btn-outline" id="clear-filters">Clear search and filters</button>
+    </div>
+
+    <!-- 6. PHOTO GRID: 5 photos per category, in the same order as the chips -->
+<section class="photo-grid" id="photo-grid" aria-label="Photos">
+
+  <!-- ART GALLERY -->
+  <figure class="photo" data-category="art-gallery" data-license="premium"><img src="IMAGES/ART GALLARY/ART 1.avif" alt="Art Gallery photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="art-gallery" data-license="free"><img src="IMAGES/ART GALLARY/ART 2.avif" alt="Art Gallery photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="art-gallery" data-license="premium"><img src="IMAGES/ART GALLARY/ART 3.avif" alt="Art Gallery photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="art-gallery" data-license="free"><img src="IMAGES/ART GALLARY/ART 4.avif" alt="Art Gallery photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="art-gallery" data-license="premium"><img src="IMAGES/ART GALLARY/ART 5.avif" alt="Art Gallery photo 5" loading="lazy"></figure>
+
+  <!-- MUSEUM -->
+  <figure class="photo" data-category="museum" data-license="premium"><img src="IMAGES/MUSEUMS/MUS 1.avif" alt="Museum photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="museum" data-license="free"><img src="IMAGES/MUSEUMS/MUS 2.avif" alt="Museum photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="museum" data-license="premium"><img src="IMAGES/MUSEUMS/MUS 3.avif" alt="Museum photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="museum" data-license="free"><img src="IMAGES/MUSEUMS/MUS 4.avif" alt="Museum photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="museum" data-license="premium"><img src="IMAGES/MUSEUMS/MUS 5.avif" alt="Museum photo 5" loading="lazy"></figure>
+
+  <!-- GALLERY WALL -->
+  <figure class="photo" data-category="gallery-wall" data-license="premium"><img src="IMAGES/GALLARY WALL/GW 1.webp" alt="Gallery Wall photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="gallery-wall" data-license="free"><img src="IMAGES/GALLARY WALL/GW 2.webp" alt="Gallery Wall photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="gallery-wall" data-license="premium"><img src="IMAGES/GALLARY WALL/GW 3.webp" alt="Gallery Wall photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="gallery-wall" data-license="free"><img src="IMAGES/GALLARY WALL/GW 4.webp" alt="Gallery Wall photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="gallery-wall" data-license="premium"><img src="IMAGES/GALLARY WALL/GW 5.webp" alt="Gallery Wall photo 5" loading="lazy"></figure>
+
+  <!-- EXHIBITION -->
+  <figure class="photo" data-category="exhibition" data-license="premium"><img src="IMAGES/EXHIBITION/EX 1.avif" alt="Exhibition photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="exhibition" data-license="free"><img src="IMAGES/EXHIBITION/EX 2.avif" alt="Exhibition photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="exhibition" data-license="premium"><img src="IMAGES/EXHIBITION/EX 3.avif" alt="Exhibition photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="exhibition" data-license="free"><img src="IMAGES/EXHIBITION/EX 4.avif" alt="Exhibition photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="exhibition" data-license="premium"><img src="IMAGES/EXHIBITION/EX 5.avif" alt="Exhibition photo 5" loading="lazy"></figure>
+
+  <!-- PICTURE -->
+  <figure class="photo" data-category="picture" data-license="premium"><img src="IMAGES/PICTURE/PIC 1.avif" alt="Picture photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="picture" data-license="free"><img src="IMAGES/PICTURE/PIC 2.avif" alt="Picture photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="picture" data-license="premium"><img src="IMAGES/PICTURE/PIC 3.avif" alt="Picture photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="picture" data-license="free"><img src="IMAGES/PICTURE/PIC 4.avif" alt="Picture photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="picture" data-license="premium"><img src="IMAGES/PICTURE/PIC 5.avif" alt="Picture photo 5" loading="lazy"></figure>
+
+  <!-- PAINTING -->
+  <figure class="photo" data-category="painting" data-license="premium"><img src="IMAGES/PAINTING/PAINT 1.avif" alt="Painting photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="painting" data-license="free"><img src="IMAGES/PAINTING/PAINT 2.avif" alt="Painting photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="painting" data-license="premium"><img src="IMAGES/PAINTING/PAINT 3.avif" alt="Painting photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="painting" data-license="free"><img src="IMAGES/PAINTING/PAINT 4.avif" alt="Painting photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="painting" data-license="premium"><img src="IMAGES/PAINTING/PAINT 5.avif" alt="Painting photo 5" loading="lazy"></figure>
+
+  <!-- PHOTO GALLERY -->
+  <figure class="photo" data-category="photo-gallery" data-license="premium"><img src="IMAGES/PHOTO GALLARY/PG 1.avif" alt="Photo Gallery photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="photo-gallery" data-license="free"><img src="IMAGES/PHOTO GALLARY/PG 2.avif" alt="Photo Gallery photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="photo-gallery" data-license="premium"><img src="IMAGES/PHOTO GALLARY/PG 3.avif" alt="Photo Gallery photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="photo-gallery" data-license="free"><img src="IMAGES/PHOTO GALLARY/PG 4.avif" alt="Photo Gallery photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="photo-gallery" data-license="free"><img src="IMAGES/PHOTO GALLARY/PG 5.avif" alt="Photo Gallery photo 5" loading="lazy"></figure>
+
+  <!-- ART -->
+  <figure class="photo" data-category="art" data-license="premium"><img src="IMAGES/ART/ART 1.avif" alt="Art photo 1" loading="lazy"></figure>
+  <figure class="photo" data-category="art" data-license="free"><img src="IMAGES/ART/ART 2.avif" alt="Art photo 2" loading="lazy"></figure>
+  <figure class="photo" data-category="art" data-license="premium"><img src="IMAGES/ART/ART 3.avif" alt="Art photo 3" loading="lazy"></figure>
+  <figure class="photo" data-category="art" data-license="free"><img src="IMAGES/ART/ART 4.avif" alt="Art photo 4" loading="lazy"></figure>
+  <figure class="photo" data-category="art" data-license="premium"><img src="IMAGES/ART/ART 5.avif" alt="Art photo 5" loading="lazy"></figure>
+
+</section>
+
+    <!-- 7. FOOTER -->
+    <footer class="site-footer">
+
+      <!-- Top row: logo, main links, social icons -->
+      <div class="footer-top">
+        <a href="#" class="footer-logo">Gallery</a>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <ul>
+            <li><a href="#">For photographers</a></li>
+            <li><a href="#">Hire creators</a></li>
+            <li><a href="#">Inspiration</a></li>
+            <li><a href="#">Advertising</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </nav>
+
+        <ul class="social">
+          <li><a href="#" aria-label="X (Twitter)">𝕏</a></li>
+          <li><a href="#" aria-label="Facebook">f</a></li>
+          <li><a href="#" aria-label="Instagram">◎</a></li>
+          <li><a href="#" aria-label="Pinterest">P</a></li>
+        </ul>
+      </div>
+
+      <!-- Bottom row: copyright + small links -->
+      <div class="footer-bottom">
+        <ul class="legal">
+          <li>© 2026 Gallery</li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Cookies</a></li>
+        </ul>
+
+        <ul class="legal">
+          <li><a href="#">Jobs</a></li>
+          <li><a href="#">Tags</a></li>
+          <li><a href="#">Places</a></li>
+          <li><a href="#">Resources</a></li>
+        </ul>
+      </div>
+
+    </footer>
+
+  </main>
+
+  <!-- 8. LIGHTBOX (hidden until a photo is clicked) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Close viewer">✕</button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Previous photo">❮</button>
+
+    <figure class="lb-figure">
+      <img class="lb-image" id="lb-image" alt="">
+      <figcaption>
+        <span id="lb-caption"></span>
+        <span id="lb-count"></span>
+      </figcaption>
+    </figure>
+
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Next photo">❯</button>
+  </div>
+
+  <script src="gallary.js"></script>
+</body>
+
+</body>
+</html>
